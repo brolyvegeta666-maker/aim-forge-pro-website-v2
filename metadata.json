@@ -1,0 +1,6 @@
+{
+  "name": "AIM FORGE PRO",
+  "description": "Android gaming optimization companion website for Free Fire and Free Fire MAX players featuring a gaming sidebar, battery and temperature monitoring, and device-specific configuration guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

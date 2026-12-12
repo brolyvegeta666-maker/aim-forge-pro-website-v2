@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #060911;
+  --color-charcoal: #0C111D;
+  --color-navy-deep: #091022;
+  --color-surface: #111829;
+  --color-electric: #3B82F6;
+  --color-cyan-glow: #22D3EE;
+  --color-violet-tint: #8B5CF6;
+}
+
+@layer base {
+  html {
+    background-color: #060911;
+    color: #f1f5f9;
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.25rem;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* Optical compensation for light copy on dark obsidian canvas */
+  body {
+    letter-spacing: 0.005em;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Precision gaming glassmorphism surfaces */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(17, 25, 44, 0.84) 0%,
+    rgba(10, 15, 29, 0.76) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-interactive:hover {
+  border-color: rgba(56, 189, 248, 0.32);
+}
+
+.glass-panel-subtle {
+  background: linear-gradient(
+    160deg,
+    rgba(14, 21, 38, 0.72) 0%,
+    rgba(9, 14, 27, 0.68) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.11);
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-subtle:hover {
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Subtle engineering grid background texture */
+.tech-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(59, 130, 246, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Hardware hairline sheen for clean section transitions */
+.electric-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(59, 130, 246, 0.42) 32%,
+    rgba(34, 211, 238, 0.55) 50%,
+    rgba(139, 92, 246, 0.38) 68%,
+    transparent 100%
+  );
+}
+
+/* Subtle OLED display diagonal specular glass sheen */
+.oled-sheen {
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.07) 0%,
+    rgba(255, 255, 255, 0.015) 36%,
+    transparent 52%
+  );
+}
